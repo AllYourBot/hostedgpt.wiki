@@ -8,9 +8,15 @@ I, [2024-04-29T18:23:10.309082 #91]  INFO -- : [ActiveJob] [GetNextAIMessageJob]
 In console you can find the specific job using that `Job ID`:
 
 ```
-SolidQueue::Job.find_by(active_job_id: '33930e21-87b8-4173-9c6e-edc5e39ecf4b')
+job = SolidQueue::Job.find_by(active_job_id: '33930e21-87b8-4173-9c6e-edc5e39ecf4b')
 
 # or
 
 SolidQueue::Job.where("CAST(arguments AS json) ->> 'job_id' = ?", '33930e21-87b8-4173-9c6e-edc5e39ecf4b')
+```
+
+You can find any failed executions with:
+
+```
+job.failed_executions 
 ```
