@@ -1,8 +1,8 @@
 If you want to locally run Docker just as it is in production, here are the steps to do so. For example, this is helpful if there is an asset compilation issue on Render which is not occurring locally and you want to fully replicate the production environment.
 
-1. Temporarily edit your `Dockerfile` to change PORT to 3000
+1. Temporarily edit your `Dockerfile`, in the section `START OF RENDER` and change PORT to 3000
 2. Temporarily edit `production.rb` to comment out `config.force_ssl = true`
-3. Build the image: `docker build --target deployment -t hostedgpt-deployment:latest .`
+3. Build the image: `docker build --target render-production -t hostedgpt-deployment:latest .`
 4. Temporarily edit your `compose.yml` file to:
 * Remove the `volumes:` section
 * Remove the whole `build:` block and replace with `image: hostedgpt-deployment:latest`
