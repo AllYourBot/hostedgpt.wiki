@@ -1,9 +1,8 @@
-https://fly.io/ruby-dispatch/run-ordinary-rails-apps-globally
-https://github.com/superfly/fly-ruby
-https://fly.io/blog/last-mile-redis
-https://edgeguides.rubyonrails.org/active_record_multiple_databases.html#setting-up-your-application
-https://fly.io/docs/reference/regions/
-
+* https://fly.io/ruby-dispatch/run-ordinary-rails-apps-globally
+* https://github.com/superfly/fly-ruby
+* https://fly.io/blog/last-mile-redis
+* https://edgeguides.rubyonrails.org/active_record_multiple_databases.html#setting-up-your-application
+* https://fly.io/docs/reference/regions/
 
 # DATABASES
 
