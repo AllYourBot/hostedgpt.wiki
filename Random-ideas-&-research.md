@@ -53,3 +53,8 @@ There are now many open source projects that support writing a project from scra
 * https://github.com/AntonOsika/gpt-engineer4
 * https://github.com/smol-ai/developer
 * How can ChatGPT be effectively utilized for reading library source code, resolving coding issues, and serving as a dedicated coding assistant tailored for a specific repo?
+
+# Starter projects
+
+* https://jumpstartrails.com/#features
+* Bullet train
