@@ -31,6 +31,7 @@ And this LlocalSearch project is using this prebuilt docker image of SearXNG: [h
 
 * https://opensourcealts.com/project/chatgpt
 * https://github.com/billmei/every-chatgpt-gui
+* https://saner.ai/90-places-to-launch-your-ai-saas-startup-continuously-update/
 
 # Agents
 
