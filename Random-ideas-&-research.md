@@ -26,6 +26,7 @@ And this LlocalSearch project is using this prebuilt docker image of SearXNG: [h
 * https://www.reddit.com/user/Zer0Tokens
 * https://msty.app/
 * https://docs.openwebui.com/
+* https://bento.me/jordi
 
 # Promotional lists
 
