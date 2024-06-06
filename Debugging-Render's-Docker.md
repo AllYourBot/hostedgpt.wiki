@@ -12,7 +12,8 @@ RAILS_ENV=production
 RAILS_FORCE_SSL=false
 RUN_SOLID_QUEUE_IN_PUMA=true
 SECRET_KEY_BASE=[copy from Render]
+RAILS_MASTER_KEY=[copy from Render]
 ```
-6. Run `docker compose up` and everything should start
+6. Run `docker compose up` and everything should start. NOTE: If you get an error about key length then change your RAILS_MASTER_KEY to be what is in your local `master.key` file, Render seems to generate the wrong length key but somehow it works on Render's servers
 7. Visit http://localhost:3000 but if you are incorrectly redirected to http:// try it in incognito, if you still are redirected then within Chrome go to chrome://net-internals/#hsts and within the "Delete domain security policies" search for "localhost" and Delete. Then try again.
 8. Note: Local changes to rails files will no longer be reflected in the running instance. You can connect to the running docker instance to inspect the filesystem by doing: `docker ps` and finding the container ID for "hostedgpt-base" then do `docker exec -it PASTE_ID /bin/sh`
