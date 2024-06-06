@@ -4,7 +4,7 @@ If you want to locally run Docker just as it is in production, here are the step
 2. Temporarily edit `production.rb` to comment out `config.force_ssl = true`
 3. Build the image: `docker build --target render-production -t hostedgpt-deployment:latest .`
 4. Temporarily edit your `docker-compose.yml` file to:
-* Remove the `volumes:` section
+* Remove ALL references to `volumes:`
 * Remove the whole `build:` block and replace with `image: hostedgpt-deployment:latest`
 * Add these lines to the `environment:` section:
 ```
