@@ -29,3 +29,4 @@
 * Fun report / graph showing dots for days you've used it, how many messages per day, etc (kind of like github commit graphic)
 * Autosave text when you type something to your chat bot and then accidentally close the browser tab (or inadvertently refresh) it loses what you typed. It should auto-save and then reappear when you come back so you can finish typing and then submit.
 * Make a sound when don't generating a response
+* Add a SupportBot as a default assistant
