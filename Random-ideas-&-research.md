@@ -59,3 +59,7 @@ There are now many open source projects that support writing a project from scra
 
 * https://jumpstartrails.com/#features
 * Bullet train
+
+# Custom instruction ideas for different personalities / agents
+
+* https://news.ycombinator.com/item?id=40474716&utm_source=hackernewsletter&utm_medium=email&utm_term=ask_hn
