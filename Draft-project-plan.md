@@ -18,7 +18,7 @@
 # Still need to decide who for:
 
 * Changing ActiveStorage config from Postgres to Cloudflare's S3 alternative
-* Stripe billing to charge recurring fee & end-of-month true-up
+* Stripe billing to charge recurring fee & end-of-month true-up (everyone uses the same Stripe subscription portal these days)
 * Password reset feature (including sending emails, I used to use Sendgrid but who is best these days?
 * Implement SolidCache / Russian doll caching for the views that read from the DB
 
