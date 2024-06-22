@@ -6,6 +6,7 @@
 
 * https://prompts.ray.so/raycast
 * https://www.yohana.com/#things-we-do
+* https://www.rabbit.tech/promptbook.pdf
 
 # Tools for verifying facts (help with reasoning)
 
