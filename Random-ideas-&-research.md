@@ -64,3 +64,11 @@ There are now many open source projects that support writing a project from scra
 # Custom instruction ideas for different personalities / agents
 
 * https://news.ycombinator.com/item?id=40474716&utm_source=hackernewsletter&utm_medium=email&utm_term=ask_hn
+
+# Voice
+
+* https://retellai.com
+* In browser WASM whisper (a little slow but no API): https://github.com/ggerganov/whisper.cpp
+* A faster re-implementation of Whisper. This is the core of many other projects: https://github.com/SYSTRAN/faster-whisper
+  * There are speaker separation libraries built off this
+  * There is also an OpenAI Whisper compatible API server Docker image built off this
