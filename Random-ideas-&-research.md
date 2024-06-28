@@ -90,3 +90,10 @@ There are now many open source projects that support writing a project from scra
 * WebRTC: https://github.com/domchristie/webrtc-hotwire-rails
 * Notable HN discussion about Jarvis: https://news.ycombinator.com/item?id=38682095
 * Amazing integrated demo: https://www.soundhound.com/voice-ai-products/platform/
+
+# Running LLM in ruby/browser
+
+* In-browser Whisper: https://whisper-turbo.com/
+  * https://www.ratchet.sh/whisper-turbo
+  * https://x.com/fleetwood___/status/1701567799942934644
+* In-browser LLM: https://summize.fleetwood.dev/
