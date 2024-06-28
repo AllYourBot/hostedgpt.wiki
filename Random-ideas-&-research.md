@@ -75,6 +75,8 @@ There are now many open source projects that support writing a project from scra
 # Voice
 
 * First voice computer: https://www.youtube.com/watch?v=1ZXugicgn6U
+* LLM computer: https://x.com/karpathy/status/1723140519554105733
+
 * https://retellai.com
 * In browser WASM whisper (a little slow but no API): https://github.com/ggerganov/whisper.cpp
 * A faster re-implementation of Whisper. This is the core of many other projects: https://github.com/SYSTRAN/faster-whisper
