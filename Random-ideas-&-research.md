@@ -56,6 +56,13 @@ There are now many open source projects that support writing a project from scra
 * https://github.com/smol-ai/developer
 * How can ChatGPT be effectively utilized for reading library source code, resolving coding issues, and serving as a dedicated coding assistant tailored for a specific repo?
 
+# Tools
+
+* Search for AI: https://tavily.com/
+* Reader version of any page: https://simonwillison.net/2024/Jun/16/jina-ai-reader/
+* Code sandbox: https://e2b.dev/
+
+
 # Starter projects
 
 * https://jumpstartrails.com/#features
@@ -67,9 +74,16 @@ There are now many open source projects that support writing a project from scra
 
 # Voice
 
+* First voice computer: https://www.youtube.com/watch?v=1ZXugicgn6U
 * https://retellai.com
 * In browser WASM whisper (a little slow but no API): https://github.com/ggerganov/whisper.cpp
 * A faster re-implementation of Whisper. This is the core of many other projects: https://github.com/SYSTRAN/faster-whisper
   * There are speaker separation libraries built off this
   * There is also an OpenAI Whisper compatible API server Docker image built off this
+  * Collabra: agent built on Faster Whisper: https://github.com/collabora
+  * Whisper real-time: https://github.com/davabase/whisper_real_time
 * Ultravox (direct audio LLM): https://simonwillison.net/2024/Jun/10/ultravox/
+* Picovoice (hardware running): https://picovoice.ai/blog/chatgpt-ai-virtual-assistant-in-python/
+* WebRTC: https://github.com/domchristie/webrtc-hotwire-rails
+* Notable HN discussion about Jarvis: https://news.ycombinator.com/item?id=38682095
+* Amazing integrated demo: https://www.soundhound.com/voice-ai-products/platform/
