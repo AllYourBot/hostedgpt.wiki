@@ -98,6 +98,9 @@ There are now many open source projects that support writing a project from scra
   * https://x.com/fleetwood___/status/1701567799942934644
 * In-browser LLM: https://summize.fleetwood.dev/
   * https://playground.fleetwood.dev/
+* Echo cancellation
+  * https://webrtc.github.io/samples/src/content/getusermedia/record/
+  * https://github.com/varuncm/echo-cancel
 * Wakeword
   * https://github.com/Picovoice/porcupine
   * https://github.com/OzymandiasTheGreat/wakeword-zero
