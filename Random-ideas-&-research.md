@@ -97,3 +97,4 @@ There are now many open source projects that support writing a project from scra
   * https://www.ratchet.sh/whisper-turbo
   * https://x.com/fleetwood___/status/1701567799942934644
 * In-browser LLM: https://summize.fleetwood.dev/
+  * https://playground.fleetwood.dev/
