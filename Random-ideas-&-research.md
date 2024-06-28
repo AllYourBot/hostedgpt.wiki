@@ -72,3 +72,4 @@ There are now many open source projects that support writing a project from scra
 * A faster re-implementation of Whisper. This is the core of many other projects: https://github.com/SYSTRAN/faster-whisper
   * There are speaker separation libraries built off this
   * There is also an OpenAI Whisper compatible API server Docker image built off this
+* Ultravox (direct audio LLM): https://simonwillison.net/2024/Jun/10/ultravox/
