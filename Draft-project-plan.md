@@ -12,7 +12,7 @@
 
 * Bug monitoring (Sentry)
 * Uptime monitoring
-
+* Implement the Claude front-end theme and add a theme abstraction
 
 # Still need to decide who for:
 
