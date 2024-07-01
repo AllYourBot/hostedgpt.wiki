@@ -12,7 +12,6 @@
 
 * Bug monitoring (Sentry)
 * Uptime monitoring
-* Ability to track accrued token cost real-time (I'm helping on [this Issue](https://github.com/AllYourBot/hostedgpt/issues/402)) 
 
 
 # Still need to decide who for:
@@ -21,7 +20,7 @@
 * Stripe billing to charge recurring fee & end-of-month true-up (everyone uses the same Stripe subscription portal these days)
 * Password reset feature (including sending emails, I used to use Sendgrid but who is best these days?
 * Implement SolidCache / Russian doll caching for the views that read from the DB
-
+* Ability to track accrued token cost real-time (I'm helping on [this Issue](https://github.com/AllYourBot/hostedgpt/issues/402)) 
 
 # Things we might not need to do but keeping here so I don't forget
 
