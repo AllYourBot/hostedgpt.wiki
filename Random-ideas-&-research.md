@@ -48,6 +48,7 @@ And this LlocalSearch project is using this prebuilt docker image of SearXNG: [h
 * OpenDevin: https://github.com/OpenDevin/OpenDevin
 * https://plandex.ai/
 * https://www.openinterpreter.com/ 
+* Automating workflows: https://www.tasker.ai/
 
 There are now many open source projects that support writing a project from scratch, such as:
 * https://github.com/Pythagora-io/gpt-pilot2
