@@ -106,3 +106,8 @@ There are now many open source projects that support writing a project from scra
   * https://github.com/Picovoice/porcupine
   * https://github.com/OzymandiasTheGreat/wakeword-zero
   * https://github.com/dscripka/openWakeWord
+
+# Local LLM
+
+* 30gb of ram for Gemma-27b: https://huggingface.co/bartowski/gemma-2-27b-it-GGUF
+* 9b: https://huggingface.co/bartowski/gemma-2-9b-it-GGUF
