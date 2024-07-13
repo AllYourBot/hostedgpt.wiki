@@ -111,3 +111,25 @@ There are now many open source projects that support writing a project from scra
 
 * 30gb of ram for Gemma-27b: https://huggingface.co/bartowski/gemma-2-27b-it-GGUF
 * 9b: https://huggingface.co/bartowski/gemma-2-9b-it-GGUF
+
+# Business tools
+
+* Support emails: https://helptail.com/
+
+# Component library
+
+## Material design Tailwind
+
+* https://github.com/rinturaj/tailwind-material-3
+* https://github.com/aribudin/tailmater
+* https://www.material-tailwind.com/docs/html/button
+* https://tailwindcomponents.com/component/tailwind-css-button-ripple-effect-by-material-tailwind
+
+## Material design components NOT tailwind
+
+* https://github.com/material-components  < official google library
+* https://material.angular.io  < official google fork for angular
+* https://www.mdui.org  < popular other library
+
+
+* Reference: https://m3.material.io/components/cards/specs
