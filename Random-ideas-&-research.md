@@ -7,6 +7,7 @@
 * https://prompts.ray.so/raycast
 * https://www.yohana.com/#things-we-do
 * https://www.rabbit.tech/promptbook.pdf
+* Improving tricky prompts: https://www.anthropic.com/news/prompt-generator
 
 # Tools for verifying facts (help with reasoning)
 
