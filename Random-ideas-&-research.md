@@ -57,6 +57,11 @@ There are now many open source projects that support writing a project from scra
 * https://github.com/smol-ai/developer
 * How can ChatGPT be effectively utilized for reading library source code, resolving coding issues, and serving as a dedicated coding assistant tailored for a specific repo?
 
+Browser control:
+
+* https://bookface.ycombinator.com/posts/79706
+* https://app.multion.ai/playground
+
 # Tools
 
 * Search for AI: https://tavily.com/
