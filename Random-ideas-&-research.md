@@ -91,7 +91,7 @@ There are now many open source projects that support writing a project from scra
 * WebRTC: https://github.com/domchristie/webrtc-hotwire-rails
 * Notable HN discussion about Jarvis: https://news.ycombinator.com/item?id=38682095
 * Amazing integrated demo: https://www.soundhound.com/voice-ai-products/platform/
-* Training my own model (especially for kids): https://www.speak.com/blog/asr-levelup
+* Training my own model (especially for kids, Ismail knows them): https://www.speak.com/blog/asr-levelup
 
 # Running LLM in ruby/browser
 
