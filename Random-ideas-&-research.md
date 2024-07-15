@@ -137,6 +137,10 @@ Browser control:
 * https://github.com/material-components  < official google library
 * https://material.angular.io  < official google fork for angular
 * https://www.mdui.org  < popular other library
-
-
 * Reference: https://m3.material.io/components/cards/specs
+
+# Novel LLM interfaces
+
+* Topic explorer: https://globe.engineer/
+* Game tool (sent to David)
+* LLM for circuit design (did call with the guy)
