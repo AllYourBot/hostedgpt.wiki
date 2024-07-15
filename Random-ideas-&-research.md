@@ -59,7 +59,7 @@ There are now many open source projects that support writing a project from scra
 
 Browser control:
 
-* https://bookface.ycombinator.com/posts/79706
+* Skyvern: https://bookface.ycombinator.com/posts/79706
 * https://app.multion.ai/playground
 
 # Tools
