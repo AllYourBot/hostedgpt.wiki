@@ -14,7 +14,7 @@
 * Uptime monitoring
 * Implement the Claude front-end theme and add a theme abstraction
 
-# Still need to decide who for:
+# Justin
 
 * Changing ActiveStorage config from Postgres to Cloudflare's S3 alternative. Regardless of what we learn from our load test, we need to get these big files out of the database)
 * Stripe billing to charge recurring fee & end-of-month true-up (everyone uses the same Stripe subscription portal these days)
