@@ -16,7 +16,7 @@
 
 # Justin
 
-* Changing ActiveStorage config from Postgres to Cloudflare's S3 alternative. Regardless of what we learn from our load test, we need to get these big files out of the database) - https://github.com/AllYourBot/hostedgpt/pull/465
+* ~~Changing ActiveStorage config from Postgres to Cloudflare's S3 alternative. Regardless of what we learn from our load test, we need to get these big files out of the database) - https://github.com/AllYourBot/hostedgpt/pull/465~~
 * Stripe billing to charge recurring fee & end-of-month true-up (everyone uses the same Stripe subscription portal these days)
 * Password reset feature (including sending emails, I used to use Sendgrid but who is best these days?
 * Ability to track accrued token cost real-time (I'm helping on [this Issue](https://github.com/AllYourBot/hostedgpt/issues/402)) 
