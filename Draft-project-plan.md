@@ -10,9 +10,11 @@
 
 # Keith
 
+* Voice mode
+* Implement the Claude front-end theme and add a theme abstraction
 * Bug monitoring (Sentry)
 * Uptime monitoring
-* Implement the Claude front-end theme and add a theme abstraction
+
 
 # Justin
 
