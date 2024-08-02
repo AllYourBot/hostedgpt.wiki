@@ -98,6 +98,7 @@ Browser control:
 * Notable HN discussion about Jarvis: https://news.ycombinator.com/item?id=38682095
 * Amazing integrated demo: https://www.soundhound.com/voice-ai-products/platform/
 * Training my own model (especially for kids, Ismail knows them): https://www.speak.com/blog/asr-levelup
+* Lots of coverage of different voice models: https://blog.unrealspeech.com/
 
 # Running LLM in ruby/browser
 
