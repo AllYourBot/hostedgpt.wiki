@@ -145,3 +145,7 @@ Browser control:
 * Topic explorer: https://globe.engineer/
 * Game tool (sent to David)
 * LLM for circuit design (did call with the guy)
+
+# Voice
+
+* https://www.sindarin.tech/
