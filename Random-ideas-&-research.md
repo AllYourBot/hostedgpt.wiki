@@ -149,3 +149,5 @@ Browser control:
 # Voice
 
 * https://www.sindarin.tech/
+
+Webpage to markdown: https://r.jina.ai/$url
