@@ -150,4 +150,6 @@ Browser control:
 
 * https://www.sindarin.tech/
 * Good real-time interaction w/ interrupt: https://github.com/KoljaB/RealtimeVoiceChat
+  * Discussion: https://news.ycombinator.com/item?id=43899028&utm_term=comment
+
 Webpage to markdown: https://r.jina.ai/$url
