@@ -149,5 +149,5 @@ Browser control:
 # Voice
 
 * https://www.sindarin.tech/
-
+* Good real-time interaction w/ interrupt: https://github.com/KoljaB/RealtimeVoiceChat
 Webpage to markdown: https://r.jina.ai/$url
