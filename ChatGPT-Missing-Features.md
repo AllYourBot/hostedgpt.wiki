@@ -30,3 +30,5 @@
 * Autosave text when you type something to your chat bot and then accidentally close the browser tab (or inadvertently refresh) it loses what you typed. It should auto-save and then reappear when you come back so you can finish typing and then submit.
 * Make a sound when don't generating a response
 * Add a SupportBot as a default assistant
+* Capabilities per model (from OpenWebUI):
+<img width="949" height="512" alt="image" src="https://github.com/user-attachments/assets/557293e6-74da-4bfa-851d-986e44f3a23a" />
